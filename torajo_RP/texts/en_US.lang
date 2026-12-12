@@ -1,0 +1,7 @@
+{
+  "format_version": 1,
+  "translations": {
+    "entity.torajo:with_no_genius.name": "With No Genius",
+    "item.spawn_egg.entity.torajo:with_no_genius.name": "With No Genius"
+  }
+}

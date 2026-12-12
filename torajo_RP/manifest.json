@@ -1,0 +1,13 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "With No Genius - Horror (Resources)",
+    "description": "Resource pack for the With No Genius horror add-on: entity client setup and custom horror messages.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {"type": "resources", "uuid": "uuid-placeholder", "version": [1, 0, 0]}
+  ]
+}
